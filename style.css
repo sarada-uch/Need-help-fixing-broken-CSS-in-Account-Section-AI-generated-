@@ -1,0 +1,198 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Header Styling */
+header {
+    background-color: #fff;
+    display: flex; /* Puts logo and nav side-by-side */
+    justify-content: space-between; /* Pushes them to edges */
+    align-items: center;
+    padding: 10px 50px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.nav1 ul {
+    list-style: none;
+    display: flex; /* Puts menu items in a row */
+    align-items: center;
+    gap: 20px; /* Space between links */
+}
+
+.nav1 a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.nav1 a:hover {
+    color: #007BFF; /* Blue hover effect */
+}
+
+/* Button Styling (Create Account) */
+.btn-primary {
+    background-color: #333;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #555;
+}
+
+/* Hero Section Styling */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh; /* Takes up most of the screen height */
+    gap: 30px;
+    padding: 20px;
+    text-align: center;
+}
+
+.herosub h1.name {
+    font-size: 3rem;
+    color: #007BFF;
+    margin-bottom: 10px;
+    text-transform: capitalize; /* Ensures "Ryan" is capitalized */
+}
+
+.herosub h1.title {
+    font-size: 1.5rem;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+/* Hero Buttons */
+.herobutton {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.herobutton a {
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.my_blogs {
+    background-color: #007BFF;
+    color: white;
+}
+
+.contact_me {
+    border: 2px solid #007BFF;
+    color: #007BFF;
+}
+
+.my_blogs:hover { background-color: #0056b3; }
+.contact_me:hover { background-color: #e6f0ff; }
+/* The Toggle Buttons (Sign In | Create Account) */
+.form-toggle {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #f4f4f4;
+}
+
+.toggle-btn {
+    background: none;
+    border: none;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #666;
+    padding-bottom: 10px;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+/* Style for the active tab (Blue underline) */
+.toggle-btn.active {
+    color: #007BFF;
+    border-bottom: 3px solid #007BFF;
+    margin-bottom: -2px; /* Pulls it down to cover the grey line */
+}
+
+/* Form Styling */
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Space between inputs */
+}
+
+.auth-form h2 {
+    text-align: center;
+    color: #333;
+}
+
+.auth-form p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+}
+
+/* Inputs */
+.auth-form input {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    outline: none;
+    transition: border 0.3s;
+}
+
+.auth-form input:focus {
+    border-color: #007BFF;
+}
+
+/* Full Width Blue Button for Forms */
+.btn-full {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+.btn-full:hover {
+    background-color: #0056b3;
+}
+
+/* Forgot Password Link */
+.forgot-pass {
+    text-align: center;
+    color: #666;
+    text-decoration: none;
+    font-size: 0.85rem;
+    margin-top: 5px;
+}
+
+.forgot-pass:hover {
+    color: #007BFF;
+    text-decoration: underline;
+}

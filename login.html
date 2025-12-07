@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stylebeta.css"> 
+    <title>Join ImpriKing - Sign In</title>
+</head>
+<body>
+
+    <header>
+        <img src="WhatsApp Image 2025-11-30 at 15.53.59.jpeg" alt="Boruto and Sarada fans logo" width="80px" style="border-radius: 50%;">
+        
+        <nav class="nav1">
+            <ul>
+                <li><a href="test.html">Home</a></li>
+                <li><a href="blogs.html">Blogs</a></li>
+                <li><a href="login.html"><button class="btn-primary">Create account</button></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="auth-section">
+        <div class="auth-container">
+            
+            <div class="form-toggle">
+                <button id="loginBtn" class="toggle-btn active" onclick="showLogin()">Sign In</button>
+                <button id="signupBtn" class="toggle-btn" onclick="showSignup()">Create Account</button>
+            </div>
+
+            <form id="loginForm" class="auth-form">
+                <h2>Welcome Back!</h2>
+                <p>Login to manage your blogs.</p>
+                
+                <label>Email</label>
+                <input type="email" placeholder="ryan@example.com" required>
+                
+                <label>Password</label>
+                <input type="password" placeholder="Enter your password" required>
+
+                <button type="submit" class="btn-full">Log In</button>
+                <a href="#" class="forgot-pass">Forgot Password?</a>
+            </form>
+
+            <form id="signupForm" class="auth-form" style="display: none;">
+                <h2>Join Us</h2>
+                <p>Create your account to start writing.</p>
+
+                <label>Full Name</label>
+                <input type="text" placeholder="e.g. Ryan" required>
+                
+                <label>Email</label>
+                <input type="email" placeholder="ryan@example.com" required>
+                
+                <label>Password</label>
+                <input type="password" placeholder="Create a password" required>
+
+                <button type="submit" class="btn-full">Create Account</button>
+            </form>
+
+        </div>
+    </section>
+
+    <script>
+        var loginForm = document.getElementById("loginForm");
+        var signupForm = document.getElementById("signupForm");
+        var loginBtn = document.getElementById("loginBtn");
+        var signupBtn = document.getElementById("signupBtn");
+
+        function showLogin() {
+            loginForm.style.display = "flex";
+            signupForm.style.display = "none";
+            loginBtn.classList.add("active");
+            signupBtn.classList.remove("active");
+        }
+
+        function showSignup() {
+            loginForm.style.display = "none";
+            signupForm.style.display = "flex";
+            loginBtn.classList.remove("active");
+            signupBtn.classList.add("active");
+        }
+    </script>
+
+</body>
+</html>
